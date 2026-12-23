@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="224" viewBox="0 0 570 224" role="img" aria-label="Shop Platform">
+  <rect x="0.75" y="0.75" width="568.5" height="222.5" rx="16" fill="#131c18" stroke="#26342d" stroke-width="1.2"/>
+
+  <!-- Eyebrow label -->
+  <text x="28" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#72c49e">04 · COMMERCE &amp; 3D WEB</text>
+
+  <!-- Title -->
+  <text x="28" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="33" font-weight="400" fill="#f2efe6">Shop Platform</text>
+
+  <!-- Status line -->
+  <text x="28" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#829188">MULTI-SHOP BUILDER · 3D &amp; UPI</text>
+
+  <!-- Bespoke mini visual -->
+  <g transform="translate(370, 22)">
+      <rect x="0" y="0" width="174" height="92" rx="10" fill="#1a2520" stroke="#26342d" stroke-width="1"/>
+      <g transform="translate(96, 48)">
+        <polygon points="0,-28 28,-13 0,2 -28,-13" fill="#1a3027" stroke="#72c49e" stroke-width="1.3" stroke-linejoin="round"/>
+        <polygon points="-28,-13 0,2 0,30 -28,15" fill="#131c18" stroke="#72c49e" stroke-width="1.3" stroke-linejoin="round"/>
+        <polygon points="28,-13 0,2 0,30 28,15" fill="#72c49e" fill-opacity="0.16" stroke="#72c49e" stroke-width="1.3" stroke-linejoin="round"/>
+        <circle cx="28" cy="-13" r="3.5" fill="#d5b271"/>
+      </g>
+      <text x="12" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#72c49e">3D · UPI</text>
+    </g>
+
+  <!-- Description -->
+  <text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#b7c1ba">Multi-tenant storefront builder with interactive Three.js</text>
+  <text x="28" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#b7c1ba">scenes, Supabase RLS, UPI QR checkout &amp; DB exports.</text>
+
+  <!-- Stack pills -->
+  <rect x="28" y="178" width="74" height="24" rx="12" fill="#1a3027" stroke="#2d4e40" stroke-width="1"/>
+  <text x="65.0" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#72c49e">Three.js</text>
+  <rect x="109" y="178" width="74" height="24" rx="12" fill="#1a3027" stroke="#2d4e40" stroke-width="1"/>
+  <text x="146.0" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#72c49e">Supabase</text>
+  <rect x="190" y="178" width="67" height="24" rx="12" fill="#1a3027" stroke="#2d4e40" stroke-width="1"/>
+  <text x="223.5" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#72c49e">Node.js</text>
+  <rect x="264" y="178" width="41" height="24" rx="12" fill="#1a3027" stroke="#2d4e40" stroke-width="1"/>
+  <text x="284.5" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#72c49e">UPI</text>
+
+  <!-- Subtle corner arrow -->
+  <text x="536" y="201" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#72c49e">View ↗</text>
+</svg>

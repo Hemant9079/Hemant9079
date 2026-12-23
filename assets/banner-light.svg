@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Hemant Kumar — Full-Stack Developer and Cloud/DevOps Builder">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f6ef"/>
+      <stop offset="100%" stop-color="#f1eee2"/>
+    </linearGradient>
+    <clipPath id="frame-light">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="18"/>
+    </clipPath>
+    <path id="leaf-light" d="M0 0 Q-24 -40 5 -88 Q22 -38 0 0"/>
+    <g id="twig-light">
+      <path d="M0 0 Q16 -78 -10 -195" fill="none" stroke="#425637" stroke-width="3"/>
+      <use href="#leaf-light" transform="translate(4 -38) rotate(52)"/>
+      <use href="#leaf-light" transform="translate(5 -58) rotate(-46) scale(1.1)"/>
+      <use href="#leaf-light" transform="translate(3 -100) rotate(38)"/>
+      <use href="#leaf-light" transform="translate(0 -122) rotate(-58) scale(0.85)"/>
+      <use href="#leaf-light" transform="translate(-5 -160) rotate(24) scale(0.82)"/>
+    </g>
+    <path id="seal-ring-light" d="M0 -42 A42 42 0 1 1 -0.01 -42"/>
+  </defs>
+
+  <g clip-path="url(#frame-light)">
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bg-light)"/>
+
+    <!-- Topographic flow lines echoing Ledger cover -->
+    <path d="M520 190 C680 132, 830 242, 1000 162 S1140 210, 1240 148" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 203 C680 145, 830 255, 1000 175 S1140 223, 1240 161" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 216 C680 158, 830 268, 1000 188 S1140 236, 1240 174" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 229 C680 171, 830 281, 1000 201 S1140 249, 1240 187" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 242 C680 184, 830 294, 1000 214 S1140 262, 1240 200" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 255 C680 197, 830 307, 1000 227 S1140 275, 1240 213" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 268 C680 210, 830 320, 1000 240 S1140 288, 1240 226" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 281 C680 223, 830 333, 1000 253 S1140 301, 1240 239" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 294 C680 236, 830 346, 1000 266 S1140 314, 1240 252" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 307 C680 249, 830 359, 1000 279 S1140 327, 1240 265" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 320 C680 262, 830 372, 1000 292 S1140 340, 1240 278" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 333 C680 275, 830 385, 1000 305 S1140 353, 1240 291" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 346 C680 288, 830 398, 1000 318 S1140 366, 1240 304" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+    <path d="M520 359 C680 301, 830 411, 1000 331 S1140 379, 1240 317" fill="none" stroke="#205540" stroke-width="1.2" opacity="0.13"/>
+
+    <!-- Subtle botanical sprig on right -->
+    <g transform="translate(1095 335) rotate(-18) scale(1.05)" fill="#425637" opacity="0.10">
+      <use href="#twig-light" transform="translate(0 0) rotate(-10) scale(1.3)"/>
+      <use href="#twig-light" transform="translate(-38 -65) rotate(-44) scale(0.95)"/>
+      <use href="#twig-light" transform="translate(24 -120) rotate(18) scale(0.85)"/>
+    </g>
+
+    <!-- Soft ambient circle -->
+    <circle cx="1010" cy="148" r="142" fill="#205540" opacity="0.04"/>
+
+    <!-- Eyebrow status -->
+    <g transform="translate(56, 48)">
+      <circle cx="6" cy="0" r="4.5" fill="#205540"/>
+      <text x="20" y="4.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="1.6" font-weight="600" fill="#205540">HEMANT9079 · FULL-STACK &amp; CLOUD / DEVOPS</text>
+    </g>
+
+    <!-- Editorial Serif Display Name -->
+    <text x="56" y="136" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="400" letter-spacing="-1.2" fill="#1e241f">Hemant <tspan font-style="italic" fill="#205540">Kumar.</tspan></text>
+
+    <!-- Concise tagline -->
+    <text x="56" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400" fill="#4c564f">I build end-to-end web applications with React, Next.js &amp; Node.js,</text>
+    <text x="56" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400" fill="#4c564f">and automate cloud infrastructure with AWS, Terraform &amp; Docker.</text>
+
+    <!-- Focus pills -->
+    <rect x="56" y="248" width="140" height="30" rx="15" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="126.0" y="267.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#205540">B.Tech CSE · LPU</text>
+  <rect x="206" y="248" width="224" height="30" rx="15" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="318.0" y="267.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#205540">TypeScript · React · Next.js</text>
+  <rect x="440" y="248" width="196" height="30" rx="15" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="538.0" y="267.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#205540">AWS · Terraform · Docker</text>
+
+    <!-- Signature editorial seal badge on right -->
+    <g transform="translate(1058, 134)">
+      <circle cx="0" cy="0" r="58" fill="#fffdf8" stroke="#bfd2c6" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="29" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+      <text font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.8" font-weight="600" letter-spacing="1.4" fill="#205540">
+        <textPath href="#seal-ring-light" startOffset="0%" textLength="258">OPEN TO WORK • BUILD • SHIP • </textPath>
+      </text>
+      <line x1="0" y1="-20" x2="0" y2="20" transform="rotate(0)" stroke="#205540" stroke-width="2" stroke-linecap="round"/>
+      <line x1="0" y1="-20" x2="0" y2="20" transform="rotate(30)" stroke="#205540" stroke-width="2" stroke-linecap="round"/>
+      <line x1="0" y1="-20" x2="0" y2="20" transform="rotate(60)" stroke="#205540" stroke-width="2" stroke-linecap="round"/>
+      <line x1="0" y1="-20" x2="0" y2="20" transform="rotate(90)" stroke="#205540" stroke-width="2" stroke-linecap="round"/>
+      <line x1="0" y1="-20" x2="0" y2="20" transform="rotate(120)" stroke="#205540" stroke-width="2" stroke-linecap="round"/>
+      <line x1="0" y1="-20" x2="0" y2="20" transform="rotate(150)" stroke="#205540" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Quiet editorial location caption -->
+    <text x="1058" y="220" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.8" fill="#6d756e">PHAGWARA · INDIA</text>
+
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="1200" height="3.5" fill="#205540"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#d4d3c8" stroke-width="1.2"/>
+</svg>

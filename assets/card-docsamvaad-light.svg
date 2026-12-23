@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="224" viewBox="0 0 570 224" role="img" aria-label="DocSamvaad">
+  <rect x="0.75" y="0.75" width="568.5" height="222.5" rx="16" fill="#fffdf8" stroke="#d4d3c8" stroke-width="1.2"/>
+
+  <!-- Eyebrow label -->
+  <text x="28" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#205540">03 · DOCUMENT INTELLIGENCE</text>
+
+  <!-- Title -->
+  <text x="28" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="33" font-weight="400" fill="#1e241f">DocSamvaad</text>
+
+  <!-- Status line -->
+  <text x="28" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#6d756e">PDF NOTES · FAQ · RESUME MATCHER</text>
+
+  <!-- Bespoke mini visual -->
+  <g transform="translate(370, 22)">
+      <rect x="0" y="0" width="174" height="92" rx="10" fill="#efece2" stroke="#d4d3c8" stroke-width="1"/>
+      <g transform="translate(76, 14)">
+        <rect x="18" y="6" width="52" height="60" rx="5" fill="#fffdf8" stroke="#bfc0b3" stroke-width="1" transform="rotate(7 44 36)"/>
+        <rect x="0" y="4" width="54" height="62" rx="5" fill="#fffdf8" stroke="#bfd2c6" stroke-width="1.2"/>
+        <line x1="10" y1="20" x2="42" y2="20" stroke="#205540" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="10" y1="30" x2="44" y2="30" stroke="#6d756e" stroke-width="1.4" opacity="0.6" stroke-linecap="round"/>
+        <line x1="10" y1="38" x2="38" y2="38" stroke="#6d756e" stroke-width="1.4" opacity="0.6" stroke-linecap="round"/>
+        <rect x="10" y="46" width="26" height="10" rx="3" fill="#e3ece6"/>
+        <circle cx="48" cy="14" r="5" fill="#a07a36"/>
+      </g>
+      <text x="12" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#205540">PDF · AI</text>
+    </g>
+
+  <!-- Description -->
+  <text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4c564f">Page-cited PDF chat, searchable college handbook FAQ,</text>
+  <text x="28" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4c564f">and resume-to-JD keyword matcher with Gemini option.</text>
+
+  <!-- Stack pills -->
+  <rect x="28" y="178" width="67" height="24" rx="12" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="61.5" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#205540">Next.js</text>
+  <rect x="102" y="178" width="86" height="24" rx="12" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="145.0" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#205540">TypeScript</text>
+  <rect x="195" y="178" width="54" height="24" rx="12" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="222.0" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#205540">unpdf</text>
+  <rect x="256" y="178" width="61" height="24" rx="12" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="286.5" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#205540">Gemini</text>
+
+  <!-- Subtle corner arrow -->
+  <text x="536" y="201" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#205540">View ↗</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="224" viewBox="0 0 570 224" role="img" aria-label="DevOrbit">
+  <rect x="0.75" y="0.75" width="568.5" height="222.5" rx="16" fill="#131c18" stroke="#26342d" stroke-width="1.2"/>
+
+  <!-- Eyebrow label -->
+  <text x="28" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#72c49e">02 · DEVELOPER PLATFORM</text>
+
+  <!-- Title -->
+  <text x="28" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="33" font-weight="400" fill="#f2efe6">DevOrbit</text>
+
+  <!-- Status line -->
+  <text x="28" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#829188">FULL-STACK ENGINEERING WORKSPACE</text>
+
+  <!-- Bespoke mini visual -->
+  <g transform="translate(370, 22)">
+      <rect x="0" y="0" width="174" height="92" rx="10" fill="#1a2520" stroke="#26342d" stroke-width="1"/>
+      <g transform="translate(87, 46)">
+        <ellipse cx="0" cy="0" rx="54" ry="20" fill="none" stroke="#72c49e" stroke-width="1.1" opacity="0.35" transform="rotate(-14)"/>
+        <ellipse cx="0" cy="0" rx="44" ry="28" fill="none" stroke="#72c49e" stroke-width="1.1" opacity="0.22" transform="rotate(22)"/>
+        <circle cx="0" cy="0" r="9" fill="#72c49e"/>
+        <circle cx="48" cy="-14" r="4.5" fill="#d5b271"/>
+        <circle cx="-46" cy="14" r="4" fill="#72c49e" opacity="0.7"/>
+        <circle cx="14" cy="27" r="3.5" fill="#72c49e" opacity="0.5"/>
+      </g>
+      <text x="12" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#72c49e">WORKSPACE</text>
+    </g>
+
+  <!-- Description -->
+  <text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#b7c1ba">Unified workspace for planning, source review, docs,</text>
+  <text x="28" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#b7c1ba">delivery, infra inventory &amp; service monitoring.</text>
+
+  <!-- Stack pills -->
+  <rect x="28" y="178" width="86" height="24" rx="12" fill="#1a3027" stroke="#2d4e40" stroke-width="1"/>
+  <text x="71.0" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#72c49e">TypeScript</text>
+  <rect x="121" y="178" width="67" height="24" rx="12" fill="#1a3027" stroke="#2d4e40" stroke-width="1"/>
+  <text x="154.5" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#72c49e">Next.js</text>
+  <rect x="195" y="178" width="61" height="24" rx="12" fill="#1a3027" stroke="#2d4e40" stroke-width="1"/>
+  <text x="225.5" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#72c49e">Prisma</text>
+  <rect x="263" y="178" width="86" height="24" rx="12" fill="#1a3027" stroke="#2d4e40" stroke-width="1"/>
+  <text x="306.0" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#72c49e">PostgreSQL</text>
+
+  <!-- Subtle corner arrow -->
+  <text x="536" y="201" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#72c49e">View ↗</text>
+</svg>

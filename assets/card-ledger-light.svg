@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="224" viewBox="0 0 570 224" role="img" aria-label="Ledger">
+  <rect x="0.75" y="0.75" width="568.5" height="222.5" rx="16" fill="#fffdf8" stroke="#d4d3c8" stroke-width="1.2"/>
+
+  <!-- Eyebrow label -->
+  <text x="28" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#205540">01 · AI &amp; CLOUD INFRA</text>
+
+  <!-- Title -->
+  <text x="28" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="33" font-weight="400" fill="#1e241f">Ledger</text>
+
+  <!-- Status line -->
+  <text x="28" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#6d756e">INVESTMENT RESEARCH · LIVE DEMO</text>
+
+  <!-- Bespoke mini visual -->
+  <g transform="translate(370, 22)">
+      <rect x="0" y="0" width="174" height="92" rx="10" fill="#efece2" stroke="#d4d3c8" stroke-width="1"/>
+      <clipPath id="clip-ledger"><rect x="0" y="0" width="174" height="92" rx="10"/></clipPath>
+      <g clip-path="url(#clip-ledger)">
+        <path d="M0 58 Q48 16 98 48 T190 18" fill="none" stroke="#205540" stroke-width="1.15" opacity="0.22"/>
+      <path d="M0 66 Q48 22 98 52 T190 25" fill="none" stroke="#205540" stroke-width="1.15" opacity="0.26"/>
+      <path d="M0 74 Q48 28 98 56 T190 32" fill="none" stroke="#205540" stroke-width="1.15" opacity="0.30"/>
+      <path d="M0 82 Q48 34 98 60 T190 39" fill="none" stroke="#205540" stroke-width="1.15" opacity="0.34"/>
+      <path d="M0 90 Q48 40 98 64 T190 46" fill="none" stroke="#205540" stroke-width="1.15" opacity="0.38"/>
+      <path d="M0 98 Q48 46 98 68 T190 53" fill="none" stroke="#205540" stroke-width="1.15" opacity="0.42"/>
+        <circle cx="136" cy="34" r="5" fill="#a07a36"/>
+        <circle cx="136" cy="34" r="11" fill="none" stroke="#a07a36" stroke-width="1" opacity="0.45"/>
+      </g>
+      <text x="12" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#205540">MULTI-AGENT</text>
+    </g>
+
+  <!-- Description -->
+  <text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4c564f">Four-agent LangGraph.js system turning company names</text>
+  <text x="28" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4c564f">into backed INVEST / PASS verdicts with LLM fallback.</text>
+
+  <!-- Stack pills -->
+  <rect x="28" y="178" width="67" height="24" rx="12" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="61.5" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#205540">Next.js</text>
+  <rect x="102" y="178" width="99" height="24" rx="12" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="151.5" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#205540">LangGraph.js</text>
+  <rect x="208" y="178" width="80" height="24" rx="12" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="248.0" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#205540">Terraform</text>
+  <rect x="295" y="178" width="41" height="24" rx="12" fill="#e3ece6" stroke="#bfd2c6" stroke-width="1"/>
+  <text x="315.5" y="193.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#205540">AWS</text>
+
+  <!-- Subtle corner arrow -->
+  <text x="536" y="201" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#205540">View ↗</text>
+</svg>
