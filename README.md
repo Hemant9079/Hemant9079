@@ -117,13 +117,13 @@ I'm **Hemant Kumar**, a B.Tech Computer Science student at **Lovely Professional
 
 ---
 
-### Contributions
+### Daily Updates
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hemant9079/Hemant9079/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hemant9079/Hemant9079/output/github-snake.svg" />
-  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/Hemant9079/Hemant9079/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/daily-updates-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/daily-updates-light.svg" />
+  <img alt="Recent daily updates across public repositories" src="./assets/daily-updates-light.svg" width="100%" />
 </picture>
 </div>
 
